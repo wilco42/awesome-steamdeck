@@ -87,6 +87,7 @@ A curated list of awesome things regarding Valve's Steam Deck.
 - **Steam Setup**
     - [MonroeWorld's Guide to Setting All Five Custom Artwork for Non-Steam Games](https://www.youtube.com/watch?v=CJsoGik7hLo)
         - [SteamGridDB - Grid, Hero, Logo, Icon Assets](https://www.steamgriddb.com/)
+    - [Steam Deck Web App Generator](https://steam-deck-web-app-generator.vercel.app/) - Add any website, such as Netflix or Xbox Cloud Gaming, to Game Mode as a non-Steam game that opens full screen in Chrome
 
 - **General Game Performance**
     - [CryoByte33 Explaining Performance Boosts with swapfile, swappiness, and VRAM mods post-SteamOS 3.3.2](https://www.youtube.com/watch?v=od9_a1QQQns)
